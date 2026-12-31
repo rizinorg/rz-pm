@@ -224,6 +224,7 @@ source:
 	_, err = ParsePackageFile(tmpFile.Name())
 	require.Error(t, err, "missing source should fail parsing")
 	assert.Contains(t, err.Error(), "source is mandatory")
+
 	tmpFile.Truncate(0)
 	tmpFile.Seek(0, 0)
 	tmpFile.WriteString(f4)
